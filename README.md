@@ -114,6 +114,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1980-find-unique-binary-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -184,6 +185,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1980-find-unique-binary-string](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -320,6 +322,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2351-first-letter-to-appear-twice](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2540-minimum-common-value](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2540-minimum-common-value/) | Easy |
@@ -343,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
 | [2833-furthest-point-from-origin](https://github.com/gowthambaragada-a11y/Leetcode/tree/main/2833-furthest-point-from-origin/) | Easy |
